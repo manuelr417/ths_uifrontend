@@ -1,0 +1,24 @@
+button {
+  margin: 8px;
+  padding: calc(2vmin);;
+    background: #FFFFFF;
+    border: 1px solid #DFE3E8;
+    color: #000000;
+    border-radius: 4px;
+    color: #212B36;
+    border-radius: 11px;
+    font-weight: bold;
+    font-family: "Segoe UI", serif;
+    font-size: calc(2vmin);
+}
+
+button:disabled{
+    background: #C4CDD5;
+    color: #e4ecf5;
+}
+
+button.btn-current:disabled{
+    background: #FFFFFF;
+   border: 1px solid #2094f3;
+    color: #2094f3;
+}

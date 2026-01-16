@@ -1,0 +1,88 @@
+
+body {
+    background-color: #4d49fc;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.home-container{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 100px;
+    gap: 32px;
+
+    max-width: 100%; /* Make images scale down with the screen size */
+    height: auto; /* Maintain the aspect ratio */
+}
+
+.title{
+    width: 625px;
+    height: 216px;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 72px;
+    line-height: 72px;
+    display: flex;
+    align-items: center;
+    color: #FFFFFF;
+    text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    flex: none;
+    order: 1;
+    align-self: stretch;
+    flex-grow: 0;
+
+}
+
+/* Description */
+.description{
+    width: 625px;
+    height: 260px;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 40px;
+    color: #F3FFE3;
+    flex: none;
+    order: 2;
+    align-self: stretch;
+    flex-grow: 0;
+}
+
+.home-button{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex: none;
+    text-decoration: none;
+    order: 3;
+    flex-grow: 0;
+}
+
+.home-button-text{
+    display:flex;
+    align-items: center;
+    padding: 12px;
+}
+
+.app-arrow{
+    width:30px;
+    height: 30px;
+}
+
+.app-design{
+    padding: 85px;
+    max-width: 40%;
+    max-height: 35%;
+}

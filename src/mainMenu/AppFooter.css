@@ -1,0 +1,20 @@
+.App-footer {
+    width: 100%;
+    position: center;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    font-size: calc(10px + 2vmin);
+    color: #2094f3;
+    background-color: #308CDC;
+}
+.team-section {
+    background-color: #E1E1E1; /* Background color */
+    padding: 15px; /* Padding */
+    margin-bottom: 20px; /* Bottom margin */
+    margin-top: auto; /* Top margin */
+    margin-left: auto; /* Remove left margin to move the box to the left */
+    margin-right: auto; /* Keep right margin automatic */
+    max-width: 90%; /* Optional: limit the width of the box */
+}
